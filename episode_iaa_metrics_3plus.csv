@@ -1,0 +1,5 @@
+metric,value
+Krippendorff_alpha_nominal (≥3 raters),0.9909855769230769
+Fleiss_kappa (≥3 raters),0.31223227034745354
+Randolph_kappa (≥3 raters),0.696969696969697
+Overall_percent_agreement (≥3 raters),0.7575757575757577
